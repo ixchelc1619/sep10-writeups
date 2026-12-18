@@ -1,1 +1,21 @@
-
+   0 ls
+   1 ls -l
+   2 cd
+   3 ls -l
+   4 exit
+   5 mkdir nyc
+   6 cd nyc
+   7 mkdir quadrilateral
+   8 cd quadrilateral
+   9 mkdir parallelogram trapezoid
+  10 cd parallelogram
+  11 mkdir rectangle rhombus
+  12 cd rectangle 
+  13 mkdir square
+  14 cd ../rhombus
+  15 mkdir square
+  16 cd ../../trapezoid
+  17 mdkir iso-trapezoid
+  18 mkdir iso-trapezoid
+  19 cd ~
+  20 history
